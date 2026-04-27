@@ -58,6 +58,16 @@ categories:
   labels:
   - 'new resource added'
 
+exclude-labels:
+- 'snyk'
+
+autolabeler:
+- label: 'snyk'
+  title:
+  - '/\[Snyk\]/i'
+  branch:
+  - '/^snyk[-\/]/i'
+
 version-resolver:
   default: patch
   major:
