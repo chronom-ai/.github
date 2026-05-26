@@ -1,0 +1,10 @@
+title: "fix(deps): {{{snyk_pull_request_type}}} - {{{package_name}}}"
+commitMessage: "fix(deps): {{{snyk_pull_request_type}}} for {{{package_name}}}"
+description: |
+  **Snyk {{{snyk_pull_request_type}}}**
+
+  Package: `{{{package_name}}}` ({{{package_from}}} -> {{{package_to}}})
+  Severity: {{{issue_severity}}}
+  Project: {{{snyk_project_name}}}
+
+  [View on Snyk]({{{snyk_project_url}}})
