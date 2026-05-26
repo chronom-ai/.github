@@ -60,13 +60,20 @@ categories:
 
 exclude-labels:
 - 'snyk'
+- 'dependencies'
+exclude-contributors:
+- 'snyk-bot'
+- 'snyk-io[bot]'
 
 autolabeler:
 - label: 'snyk'
   title:
   - '/\[Snyk\]/i'
+  - '/snyk/i'
   branch:
   - '/^snyk[-\/]/i'
+  body:
+  - '/snyk\.io/i'
 
 version-resolver:
   default: patch
