@@ -1,10 +1,8 @@
-title: "fix(deps): {{{snyk_pull_request_type}}} - {{{package_name}}}"
-commitMessage: "fix(deps): {{{snyk_pull_request_type}}} for {{{package_name}}}"
+title: "fix(deps): {{ snyk_pull_request_type }} - {{ package_name }}"
+commitMessage: "fix(deps): {{ snyk_pull_request_type }} for {{ package_name }}"
 description: |
-  **Snyk {{{snyk_pull_request_type}}}**
+  This PR was opened by Snyk to {{ snyk_pull_request_type }} a dependency.
 
-  Package: `{{{package_name}}}` ({{{package_from}}} -> {{{package_to}}})
-  Severity: {{{issue_severity}}}
-  Project: {{{snyk_project_name}}}
-
-  [View on Snyk]({{{snyk_project_url}}})
+  Package: `{{ package_name }}` ({{ package_from }} -> {{ package_to }})
+  Issues found: {{ issue_count }}
+  Project: [{{ snyk_project_name }}]({{ snyk_project_url }})
